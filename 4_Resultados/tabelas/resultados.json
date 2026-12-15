@@ -1,0 +1,583 @@
+{
+ "n_transacoes": 163269,
+ "caixa_origem": "OperatorID",
+ "n_obs": 6267,
+ "n_caixas": 70,
+ "tipos": {
+  "Caixa com operador": 4029,
+  "Self-checkout": 2238
+ },
+ "periodos": {
+  "dez 2017": 2556,
+  "mar-abr 2019": 1883,
+  "fev 2019": 1828
+ },
+ "descritiva": {
+  "n_trans": {
+   "mean": 25.949,
+   "std": 12.733,
+   "min": 3.0,
+   "max": 66.0,
+   "CV": 0.491,
+   "assimetria": 0.314
+  },
+  "t_trans_med": {
+   "mean": 76.649,
+   "std": 25.886,
+   "min": 9.077,
+   "max": 300.571,
+   "CV": 0.338,
+   "assimetria": 1.115
+  },
+  "t_trans_cv": {
+   "mean": 0.739,
+   "std": 0.164,
+   "min": 0.065,
+   "max": 1.845,
+   "CV": 0.222,
+   "assimetria": 0.718
+  },
+  "t_pausa_med": {
+   "mean": 38.44,
+   "std": 37.441,
+   "min": 6.0,
+   "max": 528.0,
+   "CV": 0.974,
+   "assimetria": 3.393
+  },
+  "ocupacao": {
+   "mean": 51.451,
+   "std": 20.458,
+   "min": 1.333,
+   "max": 93.722,
+   "CV": 0.398,
+   "assimetria": -0.515
+  },
+  "artigos_med": {
+   "mean": 14.817,
+   "std": 6.371,
+   "min": 1.333,
+   "max": 90.333,
+   "CV": 0.43,
+   "assimetria": 1.196
+  },
+  "velocidade": {
+   "mean": 12.978,
+   "std": 6.636,
+   "min": 1.875,
+   "max": 142.009,
+   "CV": 0.511,
+   "assimetria": 1.428
+  },
+  "valor_med": {
+   "mean": 68.999,
+   "std": 31.105,
+   "min": 2.423,
+   "max": 719.1,
+   "CV": 0.451,
+   "assimetria": 2.431
+  },
+  "pct_cartao": {
+   "mean": 49.966,
+   "std": 21.278,
+   "min": 0.0,
+   "max": 100.0,
+   "CV": 0.426,
+   "assimetria": 0.875
+  },
+  "carga_loja": {
+   "mean": 301.124,
+   "std": 103.323,
+   "min": 3.0,
+   "max": 545.0,
+   "CV": 0.343,
+   "assimetria": -0.191
+  }
+ },
+ "corr": {
+  "n_trans": {
+   "n_trans": 1.0,
+   "t_trans_med": -0.415,
+   "t_trans_cv": 0.019,
+   "t_pausa_med": -0.462,
+   "ocupacao": 0.799,
+   "artigos_med": 0.224,
+   "velocidade": 0.379,
+   "valor_med": 0.236,
+   "pct_cartao": -0.187,
+   "carga_loja": 0.246
+  },
+  "t_trans_med": {
+   "n_trans": -0.415,
+   "t_trans_med": 1.0,
+   "t_trans_cv": 0.194,
+   "t_pausa_med": 0.55,
+   "ocupacao": 0.143,
+   "artigos_med": -0.15,
+   "velocidade": -0.615,
+   "valor_med": -0.117,
+   "pct_cartao": 0.36,
+   "carga_loja": 0.058
+  },
+  "t_trans_cv": {
+   "n_trans": 0.019,
+   "t_trans_med": 0.194,
+   "t_trans_cv": 1.0,
+   "t_pausa_med": 0.04,
+   "ocupacao": 0.133,
+   "artigos_med": -0.007,
+   "velocidade": -0.096,
+   "valor_med": 0.034,
+   "pct_cartao": 0.034,
+   "carga_loja": 0.078
+  },
+  "t_pausa_med": {
+   "n_trans": -0.462,
+   "t_trans_med": 0.55,
+   "t_trans_cv": 0.04,
+   "t_pausa_med": 1.0,
+   "ocupacao": -0.222,
+   "artigos_med": -0.474,
+   "velocidade": -0.624,
+   "valor_med": -0.452,
+   "pct_cartao": 0.265,
+   "carga_loja": -0.238
+  },
+  "ocupacao": {
+   "n_trans": 0.799,
+   "t_trans_med": 0.143,
+   "t_trans_cv": 0.133,
+   "t_pausa_med": -0.222,
+   "ocupacao": 1.0,
+   "artigos_med": 0.163,
+   "velocidade": 0.025,
+   "valor_med": 0.201,
+   "pct_cartao": 0.01,
+   "carga_loja": 0.343
+  },
+  "artigos_med": {
+   "n_trans": 0.224,
+   "t_trans_med": -0.15,
+   "t_trans_cv": -0.007,
+   "t_pausa_med": -0.474,
+   "ocupacao": 0.163,
+   "artigos_med": 1.0,
+   "velocidade": 0.819,
+   "valor_med": 0.868,
+   "pct_cartao": -0.021,
+   "carga_loja": 0.095
+  },
+  "velocidade": {
+   "n_trans": 0.379,
+   "t_trans_med": -0.615,
+   "t_trans_cv": -0.096,
+   "t_pausa_med": -0.624,
+   "ocupacao": 0.025,
+   "artigos_med": 0.819,
+   "velocidade": 1.0,
+   "valor_med": 0.705,
+   "pct_cartao": -0.195,
+   "carga_loja": 0.034
+  },
+  "valor_med": {
+   "n_trans": 0.236,
+   "t_trans_med": -0.117,
+   "t_trans_cv": 0.034,
+   "t_pausa_med": -0.452,
+   "ocupacao": 0.201,
+   "artigos_med": 0.868,
+   "velocidade": 0.705,
+   "valor_med": 1.0,
+   "pct_cartao": -0.011,
+   "carga_loja": 0.202
+  },
+  "pct_cartao": {
+   "n_trans": -0.187,
+   "t_trans_med": 0.36,
+   "t_trans_cv": 0.034,
+   "t_pausa_med": 0.265,
+   "ocupacao": 0.01,
+   "artigos_med": -0.021,
+   "velocidade": -0.195,
+   "valor_med": -0.011,
+   "pct_cartao": 1.0,
+   "carga_loja": 0.124
+  },
+  "carga_loja": {
+   "n_trans": 0.246,
+   "t_trans_med": 0.058,
+   "t_trans_cv": 0.078,
+   "t_pausa_med": -0.238,
+   "ocupacao": 0.343,
+   "artigos_med": 0.095,
+   "velocidade": 0.034,
+   "valor_med": 0.202,
+   "pct_cartao": 0.124,
+   "carga_loja": 1.0
+  }
+ },
+ "pares_corr_fortes": 7,
+ "n_pares": 45,
+ "variancia": {
+  "PC1": {
+   "Valor próprio": 3.643,
+   "% variância": 36.427,
+   "% acumulada": 36.427
+  },
+  "PC2": {
+   "Valor próprio": 1.809,
+   "% variância": 18.088,
+   "% acumulada": 54.515
+  },
+  "PC3": {
+   "Valor próprio": 1.522,
+   "% variância": 15.221,
+   "% acumulada": 69.736
+  },
+  "PC4": {
+   "Valor próprio": 0.963,
+   "% variância": 9.632,
+   "% acumulada": 79.368
+  },
+  "PC5": {
+   "Valor próprio": 0.808,
+   "% variância": 8.08,
+   "% acumulada": 87.448
+  },
+  "PC6": {
+   "Valor próprio": 0.668,
+   "% variância": 6.676,
+   "% acumulada": 94.124
+  },
+  "PC7": {
+   "Valor próprio": 0.363,
+   "% variância": 3.628,
+   "% acumulada": 97.753
+  },
+  "PC8": {
+   "Valor próprio": 0.153,
+   "% variância": 1.533,
+   "% acumulada": 99.286
+  },
+  "PC9": {
+   "Valor próprio": 0.042,
+   "% variância": 0.424,
+   "% acumulada": 99.71
+  },
+  "PC10": {
+   "Valor próprio": 0.029,
+   "% variância": 0.29,
+   "% acumulada": 100.0
+  }
+ },
+ "kaiser": 3,
+ "n80": 5,
+ "paralela": 3,
+ "a": 3,
+ "var_acum_a": 69.73569535167142,
+ "loadings": {
+  "PC1": {
+   "n_trans": 0.338,
+   "t_trans_med": -0.297,
+   "t_trans_cv": -0.026,
+   "t_pausa_med": -0.416,
+   "ocupacao": 0.197,
+   "artigos_med": 0.414,
+   "velocidade": 0.466,
+   "valor_med": 0.4,
+   "pct_cartao": -0.139,
+   "carga_loja": 0.132
+  },
+  "PC2": {
+   "n_trans": 0.35,
+   "t_trans_med": 0.356,
+   "t_trans_cv": 0.277,
+   "t_pausa_med": 0.05,
+   "ocupacao": 0.61,
+   "artigos_med": -0.057,
+   "velocidade": -0.241,
+   "valor_med": 0.018,
+   "pct_cartao": 0.238,
+   "carga_loja": 0.427
+  },
+  "PC3": {
+   "n_trans": -0.406,
+   "t_trans_med": 0.405,
+   "t_trans_cv": 0.13,
+   "t_pausa_med": 0.15,
+   "ocupacao": -0.195,
+   "artigos_med": 0.436,
+   "velocidade": 0.131,
+   "valor_med": 0.439,
+   "pct_cartao": 0.439,
+   "carga_loja": 0.04
+  }
+ },
+ "t2_lim99": 11.359677034806802,
+ "q_lim99": 10.253707890709249,
+ "pct_t2_99": 2.0743577469283547,
+ "pct_q_99": 2.7604914632200415,
+ "pct_ambos_99": 0.6542205201850966,
+ "top_anomalias": [
+  {
+   "id": "#1: caixa 104, Seg 18/02/2019 21h",
+   "tipo": "Caixa com operador",
+   "T2": 376.5748669216408,
+   "Q": 130.365123971217,
+   "valores": {
+    "n_trans": 6.0,
+    "t_trans_med": 38.166666666666664,
+    "t_trans_cv": 0.18334371989233328,
+    "t_pausa_med": 13.0,
+    "ocupacao": 6.361111111111111,
+    "artigos_med": 90.33333333333333,
+    "velocidade": 142.00873362445415,
+    "valor_med": 719.1,
+    "pct_cartao": 100.0,
+    "carga_loja": 92.0
+   },
+   "contrib_T2": {
+    "n_trans": 6.9,
+    "t_trans_med": -1.87,
+    "t_trans_cv": -0.11,
+    "t_pausa_med": 0.65,
+    "ocupacao": 8.87,
+    "artigos_med": 92.62,
+    "velocidade": 105.81,
+    "valor_med": 154.64,
+    "pct_cartao": 7.45,
+    "carga_loja": 1.61
+   },
+   "contrib_Q": {
+    "n_trans": 1.88,
+    "t_trans_med": 0.65,
+    "t_trans_cv": 7.41,
+    "t_pausa_med": 36.84,
+    "ocupacao": 5.22,
+    "artigos_med": 28.3,
+    "velocidade": 24.83,
+    "valor_med": 21.53,
+    "pct_cartao": 0.16,
+    "carga_loja": 3.55
+   }
+  },
+  {
+   "id": "#2: caixa 269, Dom 31/03/2019 07h",
+   "tipo": "Self-checkout",
+   "T2": 23.9100823249235,
+   "Q": 119.19159586528896,
+   "valores": {
+    "n_trans": 5.0,
+    "t_trans_med": 122.0,
+    "t_trans_cv": 1.0196273249340746,
+    "t_pausa_med": 528.0,
+    "ocupacao": 16.944444444444446,
+    "artigos_med": 14.6,
+    "velocidade": 7.1803278688524586,
+    "valor_med": 65.84400000000001,
+    "pct_cartao": 40.0,
+    "carga_loja": 49.0
+   },
+   "contrib_T2": {
+    "n_trans": 2.91,
+    "t_trans_med": 2.4,
+    "t_trans_cv": 0.38,
+    "t_pausa_med": 15.48,
+    "ocupacao": 1.88,
+    "artigos_med": -0.0,
+    "velocidade": 0.5,
+    "valor_med": -0.01,
+    "pct_cartao": -0.55,
+    "carga_loja": 0.92
+   },
+   "contrib_Q": {
+    "n_trans": 6.73,
+    "t_trans_med": 2.56,
+    "t_trans_cv": 1.64,
+    "t_pausa_med": 89.01,
+    "ocupacao": 0.93,
+    "artigos_med": 2.52,
+    "velocidade": 4.13,
+    "valor_med": 2.14,
+    "pct_cartao": 8.02,
+    "carga_loja": 1.51
+   }
+  },
+  {
+   "id": "#3: caixa 264, Sex 15/12/2017 06h",
+   "tipo": "Self-checkout",
+   "T2": 27.479105799558038,
+   "Q": 109.19846912216353,
+   "valores": {
+    "n_trans": 3.0,
+    "t_trans_med": 60.333333333333336,
+    "t_trans_cv": 0.6312139584347881,
+    "t_pausa_med": 525.0,
+    "ocupacao": 5.027777777777778,
+    "artigos_med": 3.0,
+    "velocidade": 2.983425414364641,
+    "valor_med": 13.01,
+    "pct_cartao": 100.0,
+    "carga_loja": 14.0
+   },
+   "contrib_T2": {
+    "n_trans": 3.13,
+    "t_trans_med": -0.54,
+    "t_trans_cv": 0.05,
+    "t_pausa_med": 15.32,
+    "ocupacao": 3.18,
+    "artigos_med": 0.8,
+    "velocidade": 1.12,
+    "valor_med": 0.85,
+    "pct_cartao": 1.5,
+    "carga_loja": 2.07
+   },
+   "contrib_Q": {
+    "n_trans": 7.58,
+    "t_trans_med": 11.65,
+    "t_trans_cv": 0.36,
+    "t_pausa_med": 81.02,
+    "ocupacao": 1.21,
+    "artigos_med": 0.97,
+    "velocidade": 4.11,
+    "valor_med": 1.12,
+    "pct_cartao": 0.51,
+    "carga_loja": 0.65
+   }
+  }
+ ],
+ "r2_var": {
+  "n_trans": 88.9,
+  "t_trans_med": 79.9,
+  "t_trans_cv": 16.7,
+  "t_pausa_med": 67.0,
+  "ocupacao": 87.1,
+  "artigos_med": 92.0,
+  "velocidade": 92.1,
+  "valor_med": 87.6,
+  "pct_cartao": 46.6,
+  "carga_loja": 39.5
+ },
+ "perfil_pc1_hora": {
+  "Caixa com operador|6": -0.28,
+  "Caixa com operador|7": 1.11,
+  "Caixa com operador|8": 1.32,
+  "Caixa com operador|9": 1.42,
+  "Caixa com operador|10": 1.3,
+  "Caixa com operador|11": 1.42,
+  "Caixa com operador|12": 1.29,
+  "Caixa com operador|13": 1.34,
+  "Caixa com operador|14": 1.01,
+  "Caixa com operador|15": 1.26,
+  "Caixa com operador|16": 1.24,
+  "Caixa com operador|17": 1.27,
+  "Caixa com operador|18": 1.39,
+  "Caixa com operador|19": 1.31,
+  "Caixa com operador|20": 1.09,
+  "Caixa com operador|21": 0.93,
+  "Caixa com operador|22": -0.52,
+  "Self-checkout|6": -4.32,
+  "Self-checkout|7": -2.9,
+  "Self-checkout|8": -2.87,
+  "Self-checkout|9": -2.37,
+  "Self-checkout|10": -2.0,
+  "Self-checkout|11": -1.84,
+  "Self-checkout|12": -1.85,
+  "Self-checkout|13": -1.84,
+  "Self-checkout|14": -2.21,
+  "Self-checkout|15": -2.12,
+  "Self-checkout|16": -2.08,
+  "Self-checkout|17": -1.94,
+  "Self-checkout|18": -1.88,
+  "Self-checkout|19": -2.06,
+  "Self-checkout|20": -2.31,
+  "Self-checkout|21": -2.84
+ },
+ "pc_media_tipo": {
+  "PC1": {
+   "Caixa com operador": 1.24,
+   "Self-checkout": -2.24
+  },
+  "PC2": {
+   "Caixa com operador": -0.27,
+   "Self-checkout": 0.49
+  },
+  "PC3": {
+   "Caixa com operador": -0.05,
+   "Self-checkout": 0.09
+  }
+ },
+ "pc_media_periodo": {
+  "PC1": {
+   "dez 2017": -0.24,
+   "fev 2019": 0.04,
+   "mar-abr 2019": 0.28
+  },
+  "PC2": {
+   "dez 2017": 0.54,
+   "fev 2019": -0.33,
+   "mar-abr 2019": -0.4
+  },
+  "PC3": {
+   "dez 2017": 0.12,
+   "fev 2019": -0.15,
+   "mar-abr 2019": -0.02
+  }
+ },
+ "pc_media_dia": {
+  "PC1": {
+   "Seg": -0.33,
+   "Ter": -0.39,
+   "Qua": -0.36,
+   "Qui": 0.24,
+   "Sex": 0.27,
+   "Sáb": 0.6,
+   "Dom": -0.6
+  },
+  "PC2": {
+   "Seg": -0.19,
+   "Ter": -0.21,
+   "Qua": -0.41,
+   "Qui": 0.23,
+   "Sex": 0.13,
+   "Sáb": 0.34,
+   "Dom": -0.23
+  }
+ },
+ "medias_tipo": {
+  "Caixa com operador": {
+   "n_trans": 30.46,
+   "t_trans_med": 62.98,
+   "t_trans_cv": 0.73,
+   "t_pausa_med": 17.83,
+   "ocupacao": 52.62,
+   "artigos_med": 17.98,
+   "velocidade": 17.2,
+   "valor_med": 83.32,
+   "pct_cartao": 45.29,
+   "carga_loja": 308.47
+  },
+  "Self-checkout": {
+   "n_trans": 17.82,
+   "t_trans_med": 101.25,
+   "t_trans_cv": 0.76,
+   "t_pausa_med": 75.55,
+   "ocupacao": 49.34,
+   "artigos_med": 9.12,
+   "velocidade": 5.38,
+   "valor_med": 43.22,
+   "pct_cartao": 58.38,
+   "carga_loja": 287.9
+  }
+ },
+ "estabilidade_cos": [
+  0.999,
+  0.997,
+  0.997
+ ],
+ "var_sem_outliers": [
+  38.7,
+  17.6,
+  13.6
+ ]
+}
